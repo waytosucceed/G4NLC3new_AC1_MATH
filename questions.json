@@ -1,0 +1,32 @@
+[
+  {
+    "questionNo": "Q1",
+    "question": "On a number line between 31 and 40, the number 39 is marked. Round to nearest 10.<br><img width='70%' src='./question/1.png'/>",
+    "options": ["30", "35", "40", "50"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q2",
+    "question": "Round 12,499 to the nearest 1,000.",
+    "options": ["12,000", "12,500", "13,000", "14,000"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q3",
+    "question": "Round 2.59 to the nearest tenth.<br><img width='70%' src='./question/2.png'/>",
+    "options": ["2.5", "2.6", "2.7", "3.0"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q4",
+    "question": "A watermelon weighs 4.63 kg. Round it to the nearest kg.<br><img width='40%' src='./question/3.png'/>",
+    "options": ["4 kg", "5 kg", "6 kg", "7 kg"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q5",
+    "question": "If the cost of 15 pencils is $68.55, find the cost of 1 pencil. Round the cost to the nearest tenth.<br><img width='50%' src='./question/4.png'/>",
+    "options": ["$4.5", "$4.6", "$4.7", "$4.8"],
+    "correct": 1
+  }
+]
